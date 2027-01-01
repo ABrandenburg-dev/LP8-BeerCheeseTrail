@@ -1,11 +1,52 @@
-/*===== CSS Custom Properties =====*/
-:root {
-
+/* ===== BOX-SIZING RESET =====*/
+* {
+  box-sizing: border-box;
 }
 
-/* ===== BOX-SIZING RESET =====*/
+/*===== CSS Custom Properties =====*/
+:root {
+  /* Colors */
+--color-primary: #3B82F6;
+--color-secondary: #513bf6;
+--color-accent: #852abe; /*links, hover */
+--color-highlight: #ffc107; /* current-page indicator */
+--color-background: #f9fafb;
+--color-text: #000000;
+
+/* Typography */
+--font-heading: Helvetica, Arial, sans-serif;
+--font-body: Arial, sans-serif;
+
+/* Spacing */
+--spacing-md: 1.5rem;
+}
 
 /* ===== GLOBAL / BASE STYLES =====*/
+/* element selectors style every instance of that element on the page */
+body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text);
+  background-color: var(--color-background);
+  line-height: 1.6;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+*:hover, *:focus-visible {
+  outline: 3px;
+  outline-offset: 2px;
+}
+/* ===== SKIP NAVIGATION ===== */
+a {
+   color: var(--color-accent);
+ }
+a:hover, a:focus-visible {
+   outline: 2px solid var(--color-accent);
+   text-decoration: underline;
+ }
 
 /* ===== TYPOGRAPHY =====*/
 
