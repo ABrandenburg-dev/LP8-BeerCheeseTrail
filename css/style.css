@@ -1,0 +1,22 @@
+/*===== CSS Custom Properties =====*/
+:root {
+
+}
+
+/* ===== BOX-SIZING RESET =====*/
+
+/* ===== GLOBAL / BASE STYLES =====*/
+
+/* ===== TYPOGRAPHY =====*/
+
+/* ===== LAYOUT =====*/
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+/* ===== NAVIGATION =====*/
+
+/* ===== COMPONENTS =====*/
+
+/* ===== UTILITIES =====*/
